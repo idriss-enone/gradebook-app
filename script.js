@@ -50,3 +50,16 @@ function hasPassingGrade(grade){
   }
 
 }
+
+
+function studentMsg(scoresArr,score){
+
+  let average = getAverage(scoresArr);
+  let grade = getGrade(score);
+
+  if(hasPassingGrade(score)){
+    return `Class average: ${average}. Your grade: ${grade}. You passed the course.` 
+  }else{
+    return `Class average: ${average}. Your grade: ${grade}. You failed the course.`
+  }
+}
