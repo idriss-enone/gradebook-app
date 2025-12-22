@@ -22,3 +22,21 @@ function getAverage(scoresArr){
   }
   return sum / size;
 }
+
+function getGrade(studentScore){
+
+  if(studentScore === 100){
+    return "A+";
+  } else if (studentScore >= 90 && studentScore <= 99){
+    return "A";
+  } else if (studentScore >= 80 && studentScore <= 89){
+    return "B";
+  } else if(studentScore >= 70 && studentScore <= 79){
+    return "C"; 
+  } else if(studentScore >= 60 && studentScore <= 69){
+    return "D"; 
+  } else if(studentScore >= 0 && studentScore <= 59){
+    return "F"; 
+  }
+
+}
