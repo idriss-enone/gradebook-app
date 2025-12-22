@@ -40,3 +40,13 @@ function getGrade(studentScore){
   }
 
 }
+
+function hasPassingGrade(grade){
+  let literalScore = getGrade(grade)
+  if (literalScore != "F"){
+    return true;
+  }else{
+    return false;
+  }
+
+}
